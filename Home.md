@@ -1,1 +1,6 @@
-Welcome to the connect-your-tribe-profile-card wiki!
+### chelist dod's
+
+ ✅ Je hebt je visitekaartje gemaakt met Node
+ ✅ Je kaartje gebruikt gegevens uit de REST API op whois.fdnd.nl
+ ✅ Je kaartje is gepubliceerd via cyclic.sh
+ Het eindresultaat en iteratieve werkwijze is gedocumenteerd in de Wiki
