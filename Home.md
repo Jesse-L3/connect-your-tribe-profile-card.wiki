@@ -1,4 +1,4 @@
-### chelist dod's
+### checklist DOD's
 
  ✅ Je hebt je visitekaartje gemaakt met Node
 
