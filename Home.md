@@ -6,4 +6,4 @@
 
  ✅ Je kaartje is gepubliceerd via cyclic.sh
 
- Het eindresultaat en iteratieve werkwijze is gedocumenteerd in de Wiki
+ ➖ Het eindresultaat en iteratieve werkwijze is gedocumenteerd in de Wiki
